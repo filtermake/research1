@@ -1,0 +1,15 @@
+    embed_dim: int = MISSING
+    num_heads: int = MISSING
+    gru_hidden_size: int = MISSING
+    gru_num_layers: int = MISSING
+    dropout: float = MISSING
+    freq_embed_dim: int = MISSING
+    freq_num_heads: int = MISSING
+    freq_dropout: float = MISSING
+
+    mlp_num_cells: [256,128]
+    mlp_layer_class: torch.nn.Linear
+    mlp_activation_class: torch.nn.ReLU
+    mlp_activation_kwargs: None
+    mlp_norm_class: Type[nn.Module] = None
+    mlp_norm_kwargs: Optional[dict] = None
